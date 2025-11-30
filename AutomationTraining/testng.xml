@@ -1,0 +1,46 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="GroupedTestsSuite">
+
+    <test name="SmokeTests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="pck.GroupsTest"/>
+        </classes>
+    </test>
+
+    <test name="RegressionTests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="pck.GroupsTest"/>
+        </classes>
+    </test>
+
+<test name="SanityTests">
+        <groups>
+            <run>
+                <include name="sanity"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="pck.GroupsTest"/>
+        </classes>
+    </test>
+    <test name="EndToEndTest">
+        <groups>
+            <run>
+                <include name="EndToEnd"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="pck.GroupsTest"/>
+        </classes>
+    </test>
+</suite>

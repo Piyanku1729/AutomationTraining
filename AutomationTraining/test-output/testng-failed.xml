@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [GroupedTestsSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="SanityTests(failed)">
+    <groups>
+      <run>
+        <include name="sanity"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="pck.GroupsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="openYoutube"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- pck.GroupsTest -->
+    </classes>
+  </test> <!-- SanityTests(failed) -->
+</suite> <!-- Failed suite [GroupedTestsSuite] -->
