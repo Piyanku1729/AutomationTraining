@@ -1,183 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="16" passed="15" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-22T11:16:56 IST" name="GroupedTestsSuite" finished-at="2025-11-22T11:18:07 IST" duration-ms="70342">
+  <suite started-at="2025-12-02T23:47:43 IST" name="Default suite" finished-at="2025-12-02T23:47:46 IST" duration-ms="2651">
     <groups>
-      <group name="EndToEnd">
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openYoutube" class="pck.GroupsTest"/>
-      </group> <!-- EndToEnd -->
-      <group name="regression">
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openYoutube" class="pck.GroupsTest"/>
-      </group> <!-- regression -->
-      <group name="smoke">
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openYoutube" class="pck.GroupsTest"/>
-      </group> <!-- smoke -->
-      <group name="sanity">
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@3cd3e762]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@4988d8b8]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@305b7c14]" name="openYoutube" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openGoogle()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openGoogle" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openSmileMakerCA()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openSmileMakerCA" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openTradeDepot()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openTradeDepot" class="pck.GroupsTest"/>
-        <method signature="GroupsTest.openYoutube()[pri:0, instance:pck.GroupsTest@609cd4d8]" name="openYoutube" class="pck.GroupsTest"/>
-      </group> <!-- sanity -->
     </groups>
-    <test started-at="2025-11-22T11:16:56 IST" name="SmokeTests" finished-at="2025-11-22T11:17:15 IST" duration-ms="18613">
-      <class name="pck.GroupsTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:pck.GroupsTest@3cd3e762]" started-at="2025-11-22T11:16:56 IST" name="setup" finished-at="2025-11-22T11:16:57 IST" duration-ms="1041" status="PASS">
+    <test started-at="2025-12-02T23:47:43 IST" name="Default test" finished-at="2025-12-02T23:47:46 IST" duration-ms="2651">
+      <class name="pck.PracticeAutomation">
+        <test-method is-config="true" signature="setup()[pri:0, instance:pck.PracticeAutomation@5aa9e4eb]" started-at="2025-12-02T23:47:43 IST" name="setup" finished-at="2025-12-02T23:47:45 IST" duration-ms="1494" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="openGoogle()[pri:0, instance:pck.GroupsTest@3cd3e762]" started-at="2025-11-22T11:16:57 IST" name="openGoogle" finished-at="2025-11-22T11:16:59 IST" duration-ms="2005" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openGoogle -->
-        <test-method signature="openSmileMakerCA()[pri:0, instance:pck.GroupsTest@3cd3e762]" started-at="2025-11-22T11:16:59 IST" name="openSmileMakerCA" finished-at="2025-11-22T11:17:04 IST" duration-ms="4306" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openSmileMakerCA -->
-        <test-method signature="openTradeDepot()[pri:0, instance:pck.GroupsTest@3cd3e762]" started-at="2025-11-22T11:17:04 IST" name="openTradeDepot" finished-at="2025-11-22T11:17:11 IST" duration-ms="7266" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openTradeDepot -->
-        <test-method signature="openYoutube()[pri:0, instance:pck.GroupsTest@3cd3e762]" started-at="2025-11-22T11:17:11 IST" name="openYoutube" finished-at="2025-11-22T11:17:15 IST" duration-ms="3955" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openYoutube -->
-      </class> <!-- pck.GroupsTest -->
-    </test> <!-- SmokeTests -->
-    <test started-at="2025-11-22T11:17:15 IST" name="RegressionTests" finished-at="2025-11-22T11:17:36 IST" duration-ms="21573">
-      <class name="pck.GroupsTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:pck.GroupsTest@4988d8b8]" started-at="2025-11-22T11:17:15 IST" name="setup" finished-at="2025-11-22T11:17:16 IST" duration-ms="672" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="openGoogle()[pri:0, instance:pck.GroupsTest@4988d8b8]" started-at="2025-11-22T11:17:16 IST" name="openGoogle" finished-at="2025-11-22T11:17:18 IST" duration-ms="2022" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openGoogle -->
-        <test-method signature="openSmileMakerCA()[pri:0, instance:pck.GroupsTest@4988d8b8]" started-at="2025-11-22T11:17:18 IST" name="openSmileMakerCA" finished-at="2025-11-22T11:17:22 IST" duration-ms="4788" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openSmileMakerCA -->
-        <test-method signature="openTradeDepot()[pri:0, instance:pck.GroupsTest@4988d8b8]" started-at="2025-11-22T11:17:22 IST" name="openTradeDepot" finished-at="2025-11-22T11:17:32 IST" duration-ms="9696" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openTradeDepot -->
-        <test-method signature="openYoutube()[pri:0, instance:pck.GroupsTest@4988d8b8]" started-at="2025-11-22T11:17:32 IST" name="openYoutube" finished-at="2025-11-22T11:17:36 IST" duration-ms="4383" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openYoutube -->
-      </class> <!-- pck.GroupsTest -->
-    </test> <!-- RegressionTests -->
-    <test started-at="2025-11-22T11:17:36 IST" name="SanityTests" finished-at="2025-11-22T11:17:50 IST" duration-ms="13085">
-      <class name="pck.GroupsTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:pck.GroupsTest@305b7c14]" started-at="2025-11-22T11:17:36 IST" name="setup" finished-at="2025-11-22T11:17:37 IST" duration-ms="694" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="openGoogle()[pri:0, instance:pck.GroupsTest@305b7c14]" started-at="2025-11-22T11:17:37 IST" name="openGoogle" finished-at="2025-11-22T11:17:39 IST" duration-ms="1655" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openGoogle -->
-        <test-method signature="openSmileMakerCA()[pri:0, instance:pck.GroupsTest@305b7c14]" started-at="2025-11-22T11:17:39 IST" name="openSmileMakerCA" finished-at="2025-11-22T11:17:42 IST" duration-ms="2698" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openSmileMakerCA -->
-        <test-method signature="openTradeDepot()[pri:0, instance:pck.GroupsTest@305b7c14]" started-at="2025-11-22T11:17:42 IST" name="openTradeDepot" finished-at="2025-11-22T11:17:50 IST" duration-ms="8005" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openTradeDepot -->
-        <test-method signature="openYoutube()[pri:0, instance:pck.GroupsTest@305b7c14]" started-at="2025-11-22T11:17:50 IST" name="openYoutube" finished-at="2025-11-22T11:17:50 IST" duration-ms="12" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchWindowException">
+        <test-method signature="file()[pri:0, instance:pck.PracticeAutomation@5aa9e4eb]" started-at="2025-12-02T23:47:45 IST" name="file" finished-at="2025-12-02T23:47:46 IST" duration-ms="985" status="FAIL">
+          <exception class="java.lang.IndexOutOfBoundsException">
             <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=142.0.7444.163)
-Build info: version: '4.37.0', revision: '3c1da1e342'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b190ef4a14da912f547029500162656b, get {url=https://www.youtube.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 141.0.7390.54 (b95610d5c4a5..., userDataDir: C:\Users\PRIYAN~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51285}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51285/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b190ef4a14da912f547029500162656b]]>
+              <![CDATA[Index 1 out of bounds for length 1]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=142.0.7444.163)
-Build info: version: '4.37.0', revision: '3c1da1e342'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b190ef4a14da912f547029500162656b, get {url=https://www.youtube.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 141.0.7390.54 (b95610d5c4a5..., userDataDir: C:\Users\PRIYAN~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51285}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51285/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b190ef4a14da912f547029500162656b
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:325)
-at pck.GroupsTest.openYoutube(GroupsTest.java:66)
+              <![CDATA[java.lang.IndexOutOfBoundsException: Index 1 out of bounds for length 1
+at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+at java.base/java.util.Objects.checkIndex(Objects.java:385)
+at java.base/java.util.ArrayList.get(ArrayList.java:427)
+at pck.PracticeAutomation.file(PracticeAutomation.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -206,39 +52,15 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          </exception> <!-- java.lang.IndexOutOfBoundsException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openYoutube -->
-      </class> <!-- pck.GroupsTest -->
-    </test> <!-- SanityTests -->
-    <test started-at="2025-11-22T11:17:50 IST" name="EndToEndTest" finished-at="2025-11-22T11:18:07 IST" duration-ms="16970">
-      <class name="pck.GroupsTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:17:50 IST" name="setup" finished-at="2025-11-22T11:17:50 IST" duration-ms="712" status="PASS">
+        </test-method> <!-- file -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:pck.PracticeAutomation@5aa9e4eb]" started-at="2025-12-02T23:47:46 IST" name="teardown" finished-at="2025-12-02T23:47:46 IST" duration-ms="128" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="openGoogle()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:17:50 IST" name="openGoogle" finished-at="2025-11-22T11:17:52 IST" duration-ms="1947" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openGoogle -->
-        <test-method signature="openSmileMakerCA()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:17:52 IST" name="openSmileMakerCA" finished-at="2025-11-22T11:17:55 IST" duration-ms="2326" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openSmileMakerCA -->
-        <test-method signature="openTradeDepot()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:17:55 IST" name="openTradeDepot" finished-at="2025-11-22T11:18:02 IST" duration-ms="7318" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openTradeDepot -->
-        <test-method signature="openYoutube()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:18:02 IST" name="openYoutube" finished-at="2025-11-22T11:18:07 IST" duration-ms="4658" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openYoutube -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:pck.GroupsTest@609cd4d8]" started-at="2025-11-22T11:18:07 IST" name="tearDown" finished-at="2025-11-22T11:18:07 IST" duration-ms="344" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- pck.GroupsTest -->
-    </test> <!-- EndToEndTest -->
-  </suite> <!-- GroupedTestsSuite -->
+        </test-method> <!-- teardown -->
+      </class> <!-- pck.PracticeAutomation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

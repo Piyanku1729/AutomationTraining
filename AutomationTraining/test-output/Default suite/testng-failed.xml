@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pck.WebTest">
+      <class name="pck.PracticeAutomation">
         <methods>
-          <include name="testapp"/>
           <include name="setup"/>
           <include name="teardown"/>
+          <include name="file"/>
         </methods>
-      </class> <!-- pck.WebTest -->
+      </class> <!-- pck.PracticeAutomation -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
